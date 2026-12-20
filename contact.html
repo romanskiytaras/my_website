@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подорожі — Контакти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head">
+    <img src="img/logo.png" class="logo" alt="Логотип">
+
+    <nav class="menu">
+        <ul class="menu-links">
+            <li class="menu-item">
+                <a href="index.html" class="menu-item-link">Головна</a>
+            </li>
+            <li class="menu-item">
+                <a href="destinations.html" class="menu-item-link">Напрямки</a>
+            </li>
+            <li class="menu-item">
+                <a href="contact.html" class="menu-item-link">Контакти</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact">
+    <h2 class="contact-title">Контакти</h2>
+
+    <form class="form">
+        <label class="form-label" for="name">Ім'я</label>
+        <input type="text" id="name"
+               class="form-input"
+               placeholder="Введіть ваше ім'я" required>
+
+        <label class="form-label" for="email">
+            Електронна пошта
+        </label>
+        <input type="email" id="email"
+               class="form-input"
+               placeholder="Введіть вашу пошту" required>
+
+        <label class="form-label" for="message">
+            Повідомлення
+        </label>
+        <textarea id="message"
+                  class="form-textarea"
+                  rows="6"
+                  placeholder="Ваше повідомлення..."
+                  required></textarea>
+
+        <button type="submit" class="form-button">
+            Відправити
+        </button>
+    </form>
+</section>
+
+<footer class="footer">
+    <p class="footer-info">
+        &copy; 2026 Подорожі. Всі права захищено.
+    </p>
+</footer>
+
+</body>
+</html>
